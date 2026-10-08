@@ -1,0 +1,456 @@
+/* 
+Student Name: Aden Chue
+Date: 9/17/2026
+File Name: styles.css
+*/
+
+/* 
+CSS rules resetted
+*/
+
+body, header, nav, main, footer, img, h1, h3 {
+    margin: 0;
+    padding: 0;
+    border: 0;
+}
+
+h2, p, ul {
+    margin: 0;
+    padding: 0;
+    border: 0;
+}
+
+/*
+Responsive Images with rounded corners
+*/
+
+img {
+    max-width: 100%;
+    height: auto;
+    display: block;
+    border-radius: 1em;
+    margin-left: auto;
+    margin-right: auto;
+    margin-bottom: 2em;
+}
+
+body {
+    background-color: black;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+header {
+    text-align: center;
+}
+
+h1 {
+    text-align: center;
+    color: #ffffff;
+    font-family: Georgia, serif;
+}
+
+h2 {
+    text-align: center;
+    color: #ffffff;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+h3 {
+    color: #f6eee4;
+    margin: 5px;
+    text-align: center;
+}
+
+/*
+Removes bullet markers from navigation unordered list, adds more contrastable and visually appealing colors
+*/
+
+nav {
+    background-color: #524d49;
+}
+
+nav ul {
+    list-style-type: none;
+    text-align: center;
+}
+
+nav li {
+    font-weight: bold;
+    font-size: 1.2em;
+    padding: 10px;
+}
+
+nav li a {
+    background-color: #524d49;
+    color: #ffffff;
+    display: block;
+    padding: 5px;
+    text-decoration: none;
+}
+
+/*
+Style rule to change the background color to black
+*/
+
+body {
+    background-color: black;
+}
+
+/* 
+Style rules to specifically alter content and headers to match the overall theme of the page
+*/
+
+p {
+    text-align: center;
+    font-size: .85em;
+    background-color: #524d49;
+    color: #ffffff;
+    padding: 15px;
+    font-family: Arial, Helvetica, sans-serif, serif;
+    border-radius: 8px;
+    margin-bottom: 15px;
+}
+
+/*
+Style rule to specifically change the color of links within an anchor element
+*/
+
+a, a:visited {
+    color: #ffffff;
+}
+
+/*
+Style rule to add bubbles to content
+*/
+
+.bubble {
+    display: inline-block;
+    margin-right: auto;
+    margin-left: auto;
+    background-color: #524d49;
+    padding: 5px 15px;
+    border-radius: 5px;
+    text-decoration: none;
+    list-style-type: none;
+}
+
+/*
+Style rule to remove underline from hyperlinks
+*/
+
+#link {
+    text-decoration: none;
+}
+
+.resume {
+   text-align: center;
+   font-size: 1.7em;
+   background-color: #524d49;
+   color: #ffffff;
+   padding-top: 5%;
+   padding-bottom: 5%;
+   padding-right: 5%;
+   padding-left: 5%;
+   font-family: Arial, Helvetica, sans-serif, serif;
+   border: 3.4em #524d49;
+   border-radius: 8px;
+   padding: 15px;
+   margin-bottom: 15px;
+}
+
+
+.bgcolor {
+ background-color: #524d49;
+ border: 1.4em #524d49;
+ border-radius: 8px;
+ padding: 25px;
+ margin-bottom: 10px;
+}
+
+.content-box {
+    color: #f6eee4;
+    display: block;
+    margin: 1em auto;
+    max-width: 900px;
+    text-align: center;
+}
+
+.content-box ul {
+    list-style-position: inside;
+    padding: 15px;
+}
+
+.content-box li {
+    margin-bottom: 8px;
+}
+
+iframe {
+    border: 0;
+    border-radius:5px;
+    display: block;
+    margin: 1em auto;
+    max-width: 100%;
+}
+
+.viewport-content {
+    border-radius: 5px;
+    color: #f6eee4;
+    margin: 10px auto;
+    padding: 6px 12px;
+    text-align: center;
+    width: fit-content;
+}
+
+.mobile-only {
+    background-color: #524d49;
+}
+
+.tablet-only,
+.desktop-only {
+    display: none;
+}
+
+
+
+
+
+
+
+
+
+
+
+
+/* This is the start of the image carousel
+*/
+
+
+
+
+
+
+
+
+
+
+
+
+* {
+    box-sizing: border-box;
+}
+
+/* Slideshow container */
+.slideshow-container {
+    max-width: 1000px;
+    position: relative;
+    margin: auto;
+}
+
+/* Hide the images by default */
+.mySlides {
+    display: none;
+}
+
+/* Next & previous buttons */
+.prev, .next {
+    cursor: pointer;
+    position: absolute;
+    top: 50%;
+    width: auto;
+    margin-top: -22px;
+    padding: 16px;
+    color: white;
+    font-weight: bold;
+    font-size: 18px;
+    transition: 0.6s ease;
+    border-radius: 0 3px 3px 0;
+    user-select: none;
+    background: none;
+    border: 0;
+}
+
+/* Position the "next button" to the right */
+.next {
+    right: 0;
+    border-radius: 3px 0 0 3px;
+}
+
+.slide-image {
+    width: 50%;
+}
+
+/* On hover, add a black background color with a little bit see-through */
+.prev:hover, .next:hover {
+    background-color: rgba(0,0,0,0.8);
+}
+
+/* Caption text */
+.text {
+    color: #f2f2f2;
+    font-size: 15px;
+    padding: 8px 12px;
+    position: absolute;
+    bottom: 8px;
+    width: 100%;
+    text-align: center;
+}
+
+/* Number text (1/4 etc) */
+.numbertext {
+    color: #f2f2f2;
+    font-size: 12px;
+    padding: 8px 12px;
+    position: absolute;
+    top: 0;
+}
+
+/* The dots/bullets/indicators */
+
+.dots {
+    text-align: center;
+}
+
+.dot {
+    cursor: pointer;
+    height: 15px;
+    width: 15px;
+    margin: 0 2px;
+    background-color: #bbb;
+    border-radius: 50%;
+    display: inline-block;
+    transition: background-color 0.6s ease;
+    border: 0;
+    padding: 0;
+}
+
+.active {
+    background-color: #717171;
+}
+
+/* Fading animation */
+.fade {
+    animation-name: fade;
+    animation-duration: 1.5s;
+}
+
+@keyframes fade {
+    from {
+        opacity: .4;
+    }
+
+    to {
+        opacity: 1;
+    }
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+/* This is the end of the Image Carousel, everything from here on out is from Moodle Instructions
+*/
+
+
+
+
+
+
+
+
+
+
+
+
+/* Media Queries Start here
+*/
+
+/* Tablet Viewport */
+
+@media screen and (min-width: 620px) {
+    .mobile-only {
+        display: none;
+    }
+
+    .tablet-only {
+        background-color: #524d49;
+        display: block;
+    }
+
+    .desktop-only {
+        display: none;
+    }
+
+    nav li {
+        display: inline-block;
+        margin-right: 1.5em;
+    }
+
+    header img {
+        max-width: 500px;
+    }
+
+    .slide-image {
+        width: 65%;
+    }
+}
+
+/* Desktop Viewport */
+
+@media screen and (min-width: 1000px) {
+    .mobile-only,
+    .tablet-only {
+        display: none;
+    }
+
+    .desktop-only {
+        background-color: #524d49;
+        display: block;
+    }
+
+    nav li {
+        margin-right: 2em;
+    }
+
+    nav li a:hover,
+    nav li a:focus-visible {
+        background-color: #ffffff;
+        color: #524d49;
+    }
+
+    .prev:hover,
+    .next:hover,
+    .prev:focus-visible,
+    .next:focus-visible {
+        background-color: #ffffff;
+        color: #524d49;
+    }
+
+    .dot:hover {
+        background-color: #717171;
+    }
+
+    .slide-image {
+        width: 50%;
+    }
+}
+
+
+
+
+/*Media Query for Large Desktop Viewports
+*/
+
+@media screen and (min-width: 1921px) {
+    body {
+        background: linear-gradient(#282421, #000000);
+    }
+}

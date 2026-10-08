@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta charset="UTF-8">
+    <link rel="stylesheet" href="css/styles.css">
+    <title>Portfolio</title>
+</head>
+<body>
+    <!--
+        Student Name: Aden Chue
+        File Name: portfolio.html
+        Date: 9/25/26
+    -->
+    <header>
+        <h1>Aden's Portfolio</h1>
+        <h2 class="bubble">Showcasing My Creations</h2>
+        <img src="images/sa.png" alt="S plus A engraved onto a piece of old brown wood" height="316" width="500">
+    </header>
+
+    <nav>
+<ul>
+<li><a href="index.html">Home</a></li>
+<li><a href="about.html">About Us</a> </li>
+<li><a href="portfolio.html">Portfolio</a></li>
+<li><a href="resume.html">Resume</a></li>
+<li><a href="contact.html">Contact</a></li>
+</ul>
+    </nav>
+
+  <!-- Viewport specific Visual changes with the Device -->
+    <div class="viewport-content mobile-only">You Are Currently Viewing This On A Mobile View</div>
+    <div class="viewport-content tablet-only">You Are Currently Viewing This On A Tablet View</div>
+    <div class="viewport-content desktop-only">You Are Currently Viewing This On A Desktop View</div>
+
+    <!-- Using the main area to add the main content to the webpage. -->
+    <main>
+        <center><h2 class="bubble">Click on the arrows to view my projects</h2></center>
+
+        <!-- Slideshow container. -->
+        <div class="slideshow-container">
+            <!-- Full-width images with number and caption text. -->
+            <div class="mySlides fade">
+                <div class="numbertext">1 / 5</div>
+                <img src="images/polygonal.jpg" alt="Polygonal artwork created for Mr. Myers" class="slide-image">
+                <div class="text bubble">Mr. Myers Spirit Animal!</div>
+            </div>
+
+            <div class="mySlides fade">
+                <div class="numbertext">2 / 5</div>
+                <img src="images/bookcover.png" alt="Book cover design by Mason, Danny, and Aden" class="slide-image">
+                <div class="text bubble">Mason, Danny, and Adens Book Cover</div>
+            </div>
+
+            <div class="mySlides fade">
+                <div class="numbertext">3 / 5</div>
+                <img src="images/Chue_Aden_box-1.png" alt="Crunchly product box design" class="slide-image">
+                <div class="text bubble">Prime, Lunchly, And Now Crunchly!</div>
+            </div>
+
+            <div class="mySlides fade">
+                <div class="numbertext">4 / 5</div>
+                <img src="images/ChueA_Sandwich.png" alt="Aden's first sandwich project design" class="slide-image">
+                <div class="text bubble">Aden's First Ever Project</div>
+            </div>
+
+            <div class="mySlides fade">
+                <div class="numbertext">5 / 5</div>
+                <img src="images/Chue_Aden_TextAnimated.gif" alt="Aden's Initials In GIF Form" class="slide-image">
+                <div class="text bubble">Aden's Initials</div>
+            </div>
+
+            <!-- Next and previous buttons. -->
+            <button class="prev" type="button" onclick="plusSlides(-1)" aria-label="Previous project">&#10094;</button>
+            <button class="next" type="button" onclick="plusSlides(1)" aria-label="Next project">&#10095;</button>
+        </div>
+
+        <!-- The dots/circles. -->
+        <div class="dots" aria-label="Choose a project">
+            <button class="dot" type="button" onclick="currentSlide(1)" aria-label="Show project 1"></button>
+            <button class="dot" type="button" onclick="currentSlide(2)" aria-label="Show project 2"></button>
+            <button class="dot" type="button" onclick="currentSlide(3)" aria-label="Show project 3"></button>
+            <button class="dot" type="button" onclick="currentSlide(4)" aria-label="Show project 4"></button>
+            <button class="dot" type="button" onclick="currentSlide(5)" aria-label="Show project 5"></button>
+        </div>
+
+       <h3>Video Project Below!</h3>
+         <center><video width="320" height="240" controls>
+            <source src="images/jazz.mp4" type="video/mp4">
+            Your browser does not support the video tag.
+        </video></center>
+    </main>
+
+    <footer>
+        <p><a href="mailto:adenc784@students.caldwellschools.com" class="contact" id="link">adenc784@students.caldwellschools.com</a></p>
+        <p>&copy; Copyright 2026. All Rights Reserved.</p>
+    </footer>
+
+    <script>
+        let slideIndex = 1;
+
+        // Next/previous controls.
+        function plusSlides(n) {
+            showSlides(slideIndex += n);
+        }
+
+        // Thumbnail image controls.
+        function currentSlide(n) {
+            showSlides(slideIndex = n);
+        }
+
+        function showSlides(n) {
+            let i;
+            const slides = document.getElementsByClassName("mySlides");
+            const dots = document.getElementsByClassName("dot");
+
+            if (n > slides.length) {
+                slideIndex = 1;
+            }
+
+            if (n < 1) {
+                slideIndex = slides.length;
+            }
+
+            for (i = 0; i < slides.length; i++) {
+                slides[i].style.display = "none";
+            }
+
+            for (i = 0; i < dots.length; i++) {
+                dots[i].className = dots[i].className.replace(" active", "");
+            }
+
+            if (slides.length > 0) {
+                slides[slideIndex - 1].style.display = "block";
+                dots[slideIndex - 1].className += " active";
+            }
+        }
+
+        // Start the slideshow after the page has loaded.
+        showSlides(slideIndex);
+    </script>
+</body>
+</html>
